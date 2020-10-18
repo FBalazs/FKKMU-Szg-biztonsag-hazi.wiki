@@ -2,9 +2,9 @@
 
 ## Funkcionális követelmények
 
-->![](abrak/abra1.png)<-
+![](abrak/abra1.png)
 
-->**1. ábra:** Use-case diagram<-
+**1. ábra:** Use-case diagram
 
 * A webshopot kétféle ember használhatja: egyszerű felhasználók (vásárlók és feltöltők) és adminisztrátorok. Az adminisztrátorok szélesebb körű jogosultságokkal rendelkező felhasználók, akik az oldalt tudják üzemeltetni.
 * A felhasználók tudnak regisztrálni.
@@ -30,9 +30,9 @@ A webes áruház, mint szoftver, biztonsági követelményeit a következő kate
   * Az adminisztrátorok minden vásárló adatát és kommentjét megismerhetik, hiszen szükségük lehet az adatokra hivatalos dokumentum elkészítéséhez és szükséges lehet egyes animációk vagy kommentek törlése is.
 * Integritás:
 
-->![A webáruház és környezete](abrak/abra2.PNG)<-
+![A webáruház és környezete](abrak/abra2.PNG)
 
-->**2. ábra:** A webáruház és környezete<-
+**2. ábra:** A webáruház és környezete
 
   * A vásárlók csak a saját személyes adataikat módosíthatják.
   * A vásárlók le és feltölthetnek animációkat és kommentelhetnek a animációk alá.
