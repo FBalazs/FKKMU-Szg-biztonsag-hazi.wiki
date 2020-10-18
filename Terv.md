@@ -44,7 +44,7 @@ A webes áruház, mint szoftver, biztonsági követelményeit a következő kate
 
 A követelmények ismeretében meghatározhatjuk a megvalósítandó biztonsági célokat. Ilyen cél például a biztonságos adattárolás, a naplózás, a szerepkör alapú hozzáférés-védelem, valamint a felhasználói fiókok menedzsmentje.
 
-![A vásárlókhoz köthető use case-k](abrak/abra3.png)
+![A vásárlókhoz köthető use case-k](abrak/abra3.PNG)
 
 # Threat assessment
 
@@ -114,26 +114,26 @@ A bejelentkezéshez használt jelszavakat a rendszernek titkosított (hash + sal
 
 # Architektúra tervek
 
-![](abrak/abra7.png)
+![](abrak/abra7.PNG)
 
 ## A rendszer struktúrája
 
-![](abrak/abra8.png)
+![](abrak/abra8.PNG)
 
 ## A rendszer viselkedése
 
-![Regisztráció](abrak/abra9.png)
+![Regisztráció](abrak/abra9.PNG)
 
-![Bejelentkezés](abrak/abra10.png)
+![Bejelentkezés](abrak/abra10.PNG)
 
-![Feltöltés](abrak/abra11.png)
+![Feltöltés](abrak/abra11.PNG)
 
-![Letöltés](abrak/abra12.png)
+![Letöltés](abrak/abra12.PNG)
 
-![Keresés](abrak/abra13.png)
+![Keresés](abrak/abra13.PNG)
 
-![Kommentelés](abrak/abra14.png)
+![Kommentelés](abrak/abra14.PNG)
 
-![Fájl törlése](abrak/abra15.png)
+![Fájl törlése](abrak/abra15.PNG)
 
-![Komment törlése](abrak/abra16.png)
+![Komment törlése](abrak/abra16.PNG)
