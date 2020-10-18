@@ -3,7 +3,9 @@
 ## Funkcionális követelmények
 
 ![](abrak/abra1.png)
-1. ábra: Use-case diagram
+
+**1. ábra:** Use-case diagram
+
 * A webshopot kétféle ember használhatja: egyszerű felhasználók (vásárlók és feltöltők) és adminisztrátorok. Az adminisztrátorok szélesebb körű jogosultságokkal rendelkező felhasználók, akik az oldalt tudják üzemeltetni.
 * A felhasználók tudnak regisztrálni.
 * A felhasználók be tudnak lépni a rendszerbe és belépés után különböző műveleteket tudnak végezni:
@@ -27,9 +29,11 @@ A webes áruház, mint szoftver, biztonsági követelményeit a következő kate
   * A vásárlók csak a saját nevükben tudjanak kommentelni.
   * Az adminisztrátorok minden vásárló adatát és kommentjét megismerhetik, hiszen szükségük lehet az adatokra hivatalos dokumentum elkészítéséhez és szükséges lehet egyes animációk vagy kommentek törlése is.
 * Integritás:
+
 ![A webáruház és környezete](abrak/abra2.PNG)
 
-2. ábra: A webáruház és környezete
+**2. ábra:** A webáruház és környezete
+
   * A vásárlók csak a saját személyes adataikat módosíthatják.
   * A vásárlók le és feltölthetnek animációkat és kommentelhetnek a animációk alá.
   * Csak az adminisztrátorok jogosultak animációkat és kommenteket törölni.
@@ -48,7 +52,8 @@ A webes áruház, mint szoftver, biztonsági követelményeit a következő kate
 A követelmények ismeretében meghatározhatjuk a megvalósítandó biztonsági célokat. Ilyen cél például a biztonságos adattárolás, a naplózás, a szerepkör alapú hozzáférés-védelem, valamint a felhasználói fiókok menedzsmentje.
 
 ![A vásárlókhoz köthető use case-k](abrak/abra3.PNG)
-3. ábra: A vásárlókhoz köthető use case-k
+
+**3. ábra:** A vásárlókhoz köthető use case-k
 
 # Threat assessment
 
@@ -65,19 +70,22 @@ A webes áruház felhasználói négyfajta különböző use case-ben jelennek m
 A use case-ek elemzése alapján meg lehet állapítani a megvalósításukhoz szükséges asseteket. A rendszer üzemeltetéséhez először szükség van fizikai assetekre. A szoftver futtatásához és az adatbázis tárolásához szükség van fizikai szerverekre (a szerverek száma a felhasználók számától függ). Továbbá szükség van távoli elérést biztosító hálózati eszközökre is. A use case-ek alapján egyfajta felhasználót lehet megkülönböztetni: a Vásárlót.
 
 ![A rendszer adatfolyam ábrája a vásárlói interakció elemzés után](abrak/abra4.png)
-4. ábra: A rendszer adatfolyam ábrája a vásárlói interakció elemzés után
+
+**4. ábra:** A rendszer adatfolyam ábrája a vásárlói interakció elemzés után
 
 A logikai assetek meghatározásához számba kell venni a megvalósításukhoz szükséges adatfolyamot. A távoli elérés megvalósításához, a rendszer felületét böngészőben fogjuk megjeleníteni a felhasználók számára. A rendszer használata során számos művelet bejelentkezéshez kötött, a bejelentkezési funkcionalitást megvalósítását a webszerverre bízzuk. A webszervernek el kell érnie a felhasználói adatokat és kezelnie kell a vásárlók animációkat érintő kéréseiket. Ezen funkciók végrehajtásához két assetre van szükség: tárolni kell a felhasználók adatai, és az általuk megvett, feltöltött animációkat és a megjegyzéseket egy adatbázisban, továbbá szükség van egy animáció és felhasználókat kezelő komponensre. A webes áruház továbbá képes az egyes animációknál egy előnézet megjelenítéséhez. Az előnézet generálásához szükség van egy animációkat feldolgozó komponensre is. Az asseteket összefoglaló adatfolyam diagram a 4. ábrán látható.
 
 Az adminisztrátorok rendelkeznek a felhasználók előbb említett use case-el, továbbá két másik use case tartozik hozzájuk: az egyes animációkhoz tartozó megjegyzéseket és animációkat törölni tudják. A biztonsági követelmények alapján az alap adminisztrátori funkciókat ki kell egészíteni: az adminisztrátoroknak tudniuk kell normál felhasználóból adminisztrátori szintre emelni és minden tevékenységüket megelőz a bejelentkezés. Az adminisztrátorhoz tartozó use case-ek a 5. ábrán vannak összefoglalva.
 
 ![Adminisztrátorhoz köthető use-case-ek](abrak/abra5.png)
-5. ábra: Adminisztrátorhoz köthető use-case-ek
+
+**5. ábra:** Adminisztrátorhoz köthető use-case-ek
 
 Az adminisztrátori use case-ek vizsgálata után az adatfolyam diagramot új assetekkel lehet kiegészíteni. Új emberi assetet kell felvenni a diagramra az adminisztrátor személyében. Továbbá új elem a megjegyzések és animációk törlése, felhasználó adminisztrátorrá tétele, ezekkel ki kell egészíteni a diagramot. A kiegészített diagram a 6. ábrán látható. Mivel nincsen további elemzendő use case, ez lesz a végső adatfolyam diagram.
 
 ![A rendszer adatfolyam ábrája az adminisztrátori interakció elemzés után](abrak/abra6.png)
-6. ábra: A rendszer adatfolyam ábrája az adminisztrátori interakció elemzés után
+
+**6. ábra:** A rendszer adatfolyam ábrája az adminisztrátori interakció elemzés után
 
 ## Támadó modell kidolgozása
 
@@ -122,38 +130,48 @@ A bejelentkezéshez használt jelszavakat a rendszernek titkosított (hash + sal
 # Architektúra tervek
 
 ![](abrak/abra7.PNG)
-7. ábra
+
+**7. ábra**
 
 ## A rendszer struktúrája
 
 ![](abrak/abra8.PNG)
-8. ábra
+
+**8. ábra**
 
 ## A rendszer viselkedése
 
 ![Regisztráció](abrak/abra9.PNG)
-9. ábra: Regisztráció
+
+**9. ábra:** Regisztráció
 
 ![Bejelentkezés](abrak/abra10.PNG)
-10. ábra: Bejelentkezés
+
+**10. ábra:** Bejelentkezés
 
 ![Feltöltés](abrak/abra11.PNG)
-11. ábra: Feltöltés
+
+**11. ábra:** Feltöltés
 
 ![Letöltés](abrak/abra12.PNG)
-12. ábra: Letöltés
+
+**12. ábra:** Letöltés
 
 ![Keresés](abrak/abra13.PNG)
-13. ábra: Keresés
+
+**13. ábra:** Keresés
 
 ![Kommentelés](abrak/abra14.PNG)
-14. ábra: Kommentelés
+
+**14. ábra:** Kommentelés
 
 ![Fájl törlése](abrak/abra15.PNG)
-15. ábra: Fájl törlése
+
+**15. ábra:** Fájl törlése
 
 ![Komment törlése](abrak/abra16.PNG)
-16. ábra: Komment törlése
+
+**16. ábra:** Komment törlése
 
 # Tesztelési terv (követelmények ellenőrzése)
 
