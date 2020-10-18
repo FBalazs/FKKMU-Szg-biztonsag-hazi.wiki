@@ -30,7 +30,7 @@ A webes áruház, mint szoftver, biztonsági követelményeit a következő kate
   * Az adminisztrátorok minden vásárló adatát és kommentjét megismerhetik, hiszen szükségük lehet az adatokra hivatalos dokumentum elkészítéséhez és szükséges lehet egyes animációk vagy kommentek törlése is.
 * Integritás:
 
-![A webáruház és környezete](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra2.PNG)
+![A webáruház és környezete](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra2.png)
 
 **2. ábra:** A webáruház és környezete
 
@@ -51,7 +51,7 @@ A webes áruház, mint szoftver, biztonsági követelményeit a következő kate
 
 A követelmények ismeretében meghatározhatjuk a megvalósítandó biztonsági célokat. Ilyen cél például a biztonságos adattárolás, a naplózás, a szerepkör alapú hozzáférés-védelem, valamint a felhasználói fiókok menedzsmentje.
 
-![A vásárlókhoz köthető use case-k](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra3.PNG)
+![A vásárlókhoz köthető use case-k](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra3.png)
 
 **3. ábra:** A vásárlókhoz köthető use case-k
 
@@ -129,47 +129,47 @@ A bejelentkezéshez használt jelszavakat a rendszernek titkosított (hash + sal
 
 # Architektúra tervek
 
-![](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra7.PNG)
+![](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra7.png)
 
 **7. ábra**
 
 ## A rendszer struktúrája
 
-![](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra8.PNG)
+![](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra8.png)
 
 **8. ábra**
 
 ## A rendszer viselkedése
 
-![Regisztráció](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra9.PNG)
+![Regisztráció](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra9.png)
 
 **9. ábra:** Regisztráció
 
-![Bejelentkezés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra10.PNG)
+![Bejelentkezés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra10.png)
 
 **10. ábra:** Bejelentkezés
 
-![Feltöltés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra11.PNG)
+![Feltöltés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra11.png)
 
 **11. ábra:** Feltöltés
 
-![Letöltés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra12.PNG)
+![Letöltés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra12.png)
 
 **12. ábra:** Letöltés
 
-![Keresés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra13.PNG)
+![Keresés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra13.png)
 
 **13. ábra:** Keresés
 
-![Kommentelés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra14.PNG)
+![Kommentelés](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra14.png)
 
 **14. ábra:** Kommentelés
 
-![Fájl törlése](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra15.PNG)
+![Fájl törlése](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra15.png)
 
 **15. ábra:** Fájl törlése
 
-![Komment törlése](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra16.PNG)
+![Komment törlése](https://github.com/FBalazs/FKKMU-Szg-biztonsag-hazi/blob/master/wiki/abrak/abra16.png)
 
 **16. ábra:** Komment törlése
 
