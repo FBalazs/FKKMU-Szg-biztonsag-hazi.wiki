@@ -28,7 +28,8 @@ A webes áruház, mint szoftver, biztonsági követelményeit a következő kate
   * Az adminisztrátorok minden vásárló adatát és kommentjét megismerhetik, hiszen szükségük lehet az adatokra hivatalos dokumentum elkészítéséhez és szükséges lehet egyes animációk vagy kommentek törlése is.
 * Integritás:
 ![A webáruház és környezete](abrak/abra2.PNG)
-  2. ábra: A webáruház és környezete
+
+2. ábra: A webáruház és környezete
   * A vásárlók csak a saját személyes adataikat módosíthatják.
   * A vásárlók le és feltölthetnek animációkat és kommentelhetnek a animációk alá.
   * Csak az adminisztrátorok jogosultak animációkat és kommenteket törölni.
