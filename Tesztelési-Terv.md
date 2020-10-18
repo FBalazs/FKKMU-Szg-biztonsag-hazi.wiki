@@ -1,1 +1,1 @@
-# Tesztekési Terv
+# Tesztelési Terv
