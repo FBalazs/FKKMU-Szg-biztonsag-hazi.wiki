@@ -1,0 +1,1 @@
+# Kijelentkezett állapotban
