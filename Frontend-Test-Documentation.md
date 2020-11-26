@@ -17,10 +17,14 @@ Kiválasztott animáció Download gombjára kattintva az animáció fájlja megj
 **Kommentelés tesztelése:** Egy animációnál a View gombra kattintva megjelenik az animáció oldala,a hol látszódnak a felhasználók eddigi kommentjei és a komment mező kitöltése után a saját kommentünk megjelenik a komemntek listájában.
 
 ## **Admin funkciók tesztelése:**
-### Felhaszánló jogának állítása: Admin felhasználóként a menüsoron megjelenik még egy gomb a Users. Erre a gombra kattintva betöltödik a felhasználók listájának oldala, ahol a kiválasztott felhasználó sorában a change role oszlopban tudjuk megváltoztatni a felhasználó szerepkörét.
 
-### Komment törlése: Admin felhasználóként az animációk komment oldalán megjelenik egy delete gomb az egyes kommentek mellett, a gombra kattintva az adott komment törlödik. 
+###Felhaszánló jogának állítása: 
+Admin felhasználóként a menüsoron megjelenik még egy gomb a Users. Erre a gombra kattintva betöltödik a felhasználók listájának oldala, ahol a kiválasztott felhasználó sorában a change role oszlopban tudjuk megváltoztatni a felhasználó szerepkörét.
 
-### Animáció törlése: Admin felhasználóként az animációk oldalán midnen animációhoz megjelenik egy delete gomb, a gombra kattintva az adott animáció törlödik a listából. 
+### Komment törlése: 
+Admin felhasználóként az animációk komment oldalán megjelenik egy delete gomb az egyes kommentek mellett, a gombra kattintva az adott komment törlödik. 
+
+### Animáció törlése: 
+Admin felhasználóként az animációk oldalán midnen animációhoz megjelenik egy delete gomb, a gombra kattintva az adott animáció törlödik a listából. 
 
 
