@@ -18,7 +18,7 @@ Kiválasztott animáció Download gombjára kattintva az animáció fájlja megj
 
 ## **Admin funkciók tesztelése:**
 
-###Felhaszánló jogának állítása: 
+### Felhaszánló jogának állítása: 
 Admin felhasználóként a menüsoron megjelenik még egy gomb a Users. Erre a gombra kattintva betöltödik a felhasználók listájának oldala, ahol a kiválasztott felhasználó sorában a change role oszlopban tudjuk megváltoztatni a felhasználó szerepkörét.
 
 ### Komment törlése: 
